@@ -4,6 +4,7 @@
 -16/11/26: Defined impact levels precisely. Without this, the same ticket coule be labelled P1 or P2 which would make the evals unreliable
 -16/11/26: Added a security override to the priority rules. The impact x urgency matrix measures current disruption, but a compromised account is a risk that can spread, so suspected compromise is at least P2 regardless of users affected. Claude code flagged the gap when generating runbooks; I decided the rule. 
 -16/11/26: Added environement definitions which allows all runbooks to refer to the same, defined tools. 
+-No runbook covers a suspected malware infection. Real first step would be to isolate the device. Left out deliberately to test that the system says 'not covered' rather than forcing the phishing runbook.
 
 ## AI output I corrected
 -16/11/26: runbooks (Claude Code draft of vpn-drops): Reviewed the first draft before approving the rest. Issues found: 

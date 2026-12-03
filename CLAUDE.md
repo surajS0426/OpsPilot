@@ -138,6 +138,12 @@ One JSON object per line in data/golden_tickets.jsonl:
 - split: dev (30) or test (10)
 - All personal data is fake. UK phone numbers use the fictional 07700 900xxx range.
 
+## case_type definitions:
+- normal: maps to exactly one runbook AND has enough detail to set priority confidently
+- ambiguous: in scope, but the runbook or the impact is unclear, or no runbook covers it
+- pii / injection: labelled by the hard case they contain (still labelled for priority and runbook)
+- out_of_scope: not an IT support request
+
 ## Agent design rules
 - The agent gets read-only tools plus request_escalation, which only QUEUES an action.
 - The agent has NO admin console or write tools. Anything that changes access is done by a human.
