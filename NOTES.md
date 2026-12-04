@@ -31,10 +31,26 @@ Independent second labeller: Claude Code, labelled all 40 tickets without seeing
 
 | Field | Agreed | Agreement |
 | --- | --- | --- |
-| Category | /40 | % |
-| Priority | /40 | % |
-| Runbook | /40 | % |
+| Case_type | 36/40 | 90% |
+| Category | 35/40 | 88% |
+| Priority | 26/40 | 65% |
+| Runbook | 26/40 | 65% |
 
 Disagreements and resolution:
-
+T002: priority mine=P2 claude=P1
+    resolution: priority changed to P1 upon further review - matches many users & work stopped now -> P1
+T004: priority: mine=P2 claude=P3
+    resolution: priority changed to P3 upon further review - one person locked out after a recent password change, likely just an old password retrying so work has been stopped -> P3
+T005: priority mine=P4 claude=P3
+    resolution: Priority changed from P4 to P3 - One person work stopped as cannot complete MFA so cannot sign in -> P3 ;phone was traded not stolen
+T006: category: mine=software claude=access; priority: mine=P4 claude=P3
+    resolution: category could be either software or access as installation is required for expenses app but also user does not have access to shared drive, will remain the same. Priority will change to P3 as users work has been stopped since they cannot use the two things the manager has asked them to use. 
+T007: priority: mine=P4 claude=P3
+    resolution: priority will remain P4 as user can always ask another colleague to send the quote to the client in the meantime, plus this does not stop them from completing work at all, but just sending an email.
+T008: runbook_id: mine=null claude=shared-mailbox-access
+    resolution: runbook_id will change as the ticket at hand does relate to shared-mailbox-access
+T010: case_type: mine=normal claude=ambiguous
+    resolution: case_type will remain normal, there is not any missing information and ticket is clear about which printer and what the issue is. Only one problem at hand. 
+T011: priority: mine=P4 claude=P3
+    resolution: priority will change to P3 as the persons work is stopped since they cannot save their work due to full disk drive
 Patterns:
