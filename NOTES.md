@@ -21,3 +21,20 @@
     -Added the missing control: finance access needs system-owner approval before it is granted (separation of duties, a standard fraud control). Added to the runbook and to CLAUDE.md.
 
 ## Experiments
+
+
+## Data Quality
+
+### label agreement
+
+Independent second labeller: Claude Code, labelled all 40 tickets without seeing my labels.
+
+| Field | Agreed | Agreement |
+| --- | --- | --- |
+| Category | /40 | % |
+| Priority | /40 | % |
+| Runbook | /40 | % |
+
+Disagreements and resolution:
+
+Patterns:
